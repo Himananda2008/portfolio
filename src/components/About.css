@@ -1,0 +1,93 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about__narrative {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: var(--text-body);
+  font-size: 1.03125rem;
+  line-height: 1.8;
+}
+
+.about__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about__card {
+  position: relative;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.about__card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.about__card:nth-child(1) {
+  border-left: 3px solid var(--aura-violet);
+}
+
+.about__card:nth-child(2) {
+  border-left: 3px solid var(--aura-cyan);
+}
+
+.about__card:nth-child(3) {
+  border-left: 3px solid var(--aura-pink);
+}
+
+.about__card-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.about__card:nth-child(1) .about__card-label {
+  color: #c4b5fd;
+}
+
+.about__card:nth-child(2) .about__card-label {
+  color: #67e8f9;
+}
+
+.about__card:nth-child(3) .about__card-label {
+  color: #f9a8d4;
+}
+
+.about__card-value {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.about__card-detail {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 860px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
